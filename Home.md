@@ -1,4 +1,4 @@
-Welcome to the sacrinull-note wiki!
+Welcome to the sacrinull-note-wiki!
 
 这个是wiki的主文件, 把一些词汇的含义及其关联展现出来
 
